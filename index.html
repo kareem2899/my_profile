@@ -461,7 +461,7 @@
         color: var(--sky);
       }
 
-      /* ── GPA BADGE ── */
+      /* ── GPA BADGE (ADDED) ── */
       .gpa-badge {
         display: inline-flex;
         align-items: center;
@@ -834,8 +834,6 @@
         flex-shrink: 0;
       }
 
-      .ach-info {
-      }
       .ach-title {
         font-size: 1rem;
         font-weight: 700;
@@ -1120,6 +1118,10 @@
               thrive under pressure. With a genuine passion for AI, I bridge the
               gap between rigorous academic theory and real-world systems — from
               satellite image analysis to LLM-powered applications.
+              <div class="gpa-badge">
+                <span class="gpa-num">3.686</span>
+                <span class="gpa-label">Cumulative GPA · 2nd in Major</span>
+              </div>
             </div>
           </div>
           <div class="about-card">
@@ -1345,12 +1347,54 @@
         </div>
       </section>
 
-      <!-- PROJECTS -->
+      <!-- PROJECTS SECTION - FIXED DUPLICATION & ADDED NEW PROJECTS -->
       <section id="projects">
         <div class="sec-label">// projects.built</div>
         <h2 class="sec-title">What I've Built</h2>
         <div class="projects-grid reveal">
+          <!-- New Projects (Added as requested) -->
           <div class="project-card p1">
+            <div class="proj-icon">📋</div>
+            <div class="proj-title">TaskFlow - AI Task & Financial Manager</div>
+            <div class="proj-desc">
+              Fully offline desktop application combining task/project management, personal finance tracking (in EGP), rich analytics with Matplotlib charts, and a private AI assistant powered by Ollama. All data stays local with SQLite.
+            </div>
+            <div class="proj-tags">
+              <span class="tag sky">Python</span>
+              <span class="tag sky">CustomTkinter</span>
+              <span class="tag emerald">SQLite</span>
+              <span class="tag emerald">Matplotlib</span>
+              <span class="tag violet">Ollama</span>
+            </div>
+            <a href="https://github.com/kareem2899/Task-management-and-Financial-analysis" 
+               target="_blank" 
+               style="margin-top: 12px; font-size: 0.75rem; color: var(--sky); text-decoration: none; display: inline-block; align-self: flex-start;">
+              → View on GitHub
+            </a>
+          </div>
+
+          <div class="project-card p2">
+            <div class="proj-icon">📚</div>
+            <div class="proj-title">StudyAI - AI-Powered Learning Platform</div>
+            <div class="proj-desc">
+              Full-stack web platform with project-based learning, PDF upload & indexing, RAG-powered chat using LLaMA 3.2, multi-session history, JWT auth with email OTP, and admin panel. Built with React + Flask.
+            </div>
+            <div class="proj-tags">
+              <span class="tag sky">React 18</span>
+              <span class="tag sky">Flask</span>
+              <span class="tag violet">LLaMA 3.2</span>
+              <span class="tag violet">RAG + FAISS</span>
+              <span class="tag emerald">PostgreSQL</span>
+            </div>
+            <a href="https://github.com/kareem2899/AI-Powered-Learning-Platform" 
+               target="_blank" 
+               style="margin-top: 12px; font-size: 0.75rem; color: var(--sky); text-decoration: none; display: inline-block; align-self: flex-start;">
+              → View on GitHub
+            </a>
+          </div>
+
+          <!-- Existing Projects (Preserved and deduplicated) -->
+          <div class="project-card p3">
             <div class="proj-icon">🛸</div>
             <div class="proj-title">Vessel Classification via SAR Images</div>
             <div class="proj-desc">
@@ -1365,13 +1409,12 @@
             </div>
           </div>
 
-          <div class="project-card p2">
+          <div class="project-card p4">
             <div class="proj-icon">🚢</div>
             <div class="proj-title">Vessel Object Detection (YOLOv8)</div>
             <div class="proj-desc">
               YOLOv8 model trained on Sentinel-2 optical imagery for vessel
-              detection, with iterative fine-tuning on edge cases (green
-              vessels).
+              detection, with iterative fine-tuning on edge cases (green vessels).
             </div>
             <div class="proj-tags">
               <span class="tag emerald">YOLOv8</span>
@@ -1380,7 +1423,7 @@
             </div>
           </div>
 
-          <div class="project-card p3">
+          <div class="project-card p5">
             <div class="proj-icon">🌊</div>
             <div class="proj-title">Red Tide Segmentation</div>
             <div class="proj-desc">
@@ -1394,7 +1437,7 @@
             </div>
           </div>
 
-          <div class="project-card p4">
+          <div class="project-card p6">
             <div class="proj-icon">🔥</div>
             <div class="proj-title">Wildfire Detection & Propagation</div>
             <div class="proj-desc">
@@ -1408,7 +1451,7 @@
             </div>
           </div>
 
-          <div class="project-card p5">
+          <div class="project-card p7">
             <div class="proj-icon">🌊</div>
             <div class="proj-title">Flood Prediction System</div>
             <div class="proj-desc">
@@ -1422,7 +1465,7 @@
             </div>
           </div>
 
-          <div class="project-card p6">
+          <div class="project-card p1">
             <div class="proj-icon">📅</div>
             <div class="proj-title">Automated Data Analysis Platform</div>
             <div class="proj-desc">
@@ -1437,7 +1480,7 @@
             </div>
           </div>
 
-          <div class="project-card p7">
+          <div class="project-card p2">
             <div class="proj-icon">🖥️</div>
             <div class="proj-title">Vision Annotation Tool (PyQt5)</div>
             <div class="proj-desc">
@@ -1452,7 +1495,7 @@
             </div>
           </div>
 
-          <div class="project-card p1">
+          <div class="project-card p3">
             <div class="proj-icon">🛢️</div>
             <div class="proj-title">Oil Spill Report Generation</div>
             <div class="proj-desc">
@@ -1659,7 +1702,7 @@
         requestAnimationFrame(animRing);
       })();
 
-      document.querySelectorAll("a,button").forEach((el) => {
+      document.querySelectorAll("a, button, .btn, .connect-btn").forEach((el) => {
         el.addEventListener("mouseenter", () => {
           cursor.style.transform = "scale(2)";
           ring.style.transform = "scale(1.5)";
